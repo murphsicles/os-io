@@ -1,0 +1,8 @@
+[package]
+name = "@os/io"
+version = "0.1.0"
+description = "Standard OS I/O and memory primitives for Zeta — read, write, mmap, malloc"
+license = "MIT"
+repository = "https://github.com/murphsicles/os-io"
+keywords = ["os", "io", "syscall", "memory"]
+categories = ["os", "system"]
